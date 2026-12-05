@@ -1,0 +1,15 @@
+ALGORITHM QUICK_SORT(A, low, high)
+
+START
+
+IF low < high THEN
+
+    SET pivotIndex = PARTITION(A, low, high)
+
+    CALL QUICK_SORT(A, low, pivotIndex-1)
+
+    CALL QUICK_SORT(A, pivotIndex+1, high)
+
+END IF
+
+STOP
