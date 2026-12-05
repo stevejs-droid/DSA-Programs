@@ -1,0 +1,19 @@
+ALGORITHM PARTITION(A, low, high)
+
+SET pivot = A[high]
+SET i = low - 1
+
+FOR j = low TO high-1
+
+    IF A[j] <= pivot THEN
+        INCREMENT i
+        SWAP A[i] AND A[j]
+    END IF
+
+END FOR
+
+SWAP A[i+1] AND A[high]
+
+RETURN i+1
+
+STOP
