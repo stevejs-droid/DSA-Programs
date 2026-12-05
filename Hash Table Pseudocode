@@ -1,0 +1,64 @@
+START
+
+SET TABLE_SIZE = 101
+
+DECLARE hashTable[TABLE_SIZE]
+
+FOR i = 0 TO TABLE_SIZE-1
+    SET hashTable[i] = EMPTY
+END FOR
+
+REPEAT
+
+    DISPLAY menu:
+        0. Exit
+        1. Insert
+        2. Search
+        3. Delete
+        4. Display
+
+    READ choice
+
+    IF choice = 1 THEN
+
+        READ key
+        SET index = key MOD TABLE_SIZE
+
+        WHILE hashTable[index] is OCCUPIED
+            SET index = (index + 1) MOD TABLE_SIZE
+        END WHILE
+
+        INSERT key at hashTable[index]
+
+    ELSE IF choice = 2 THEN
+
+        READ key
+        SEARCH for key using linear probing
+
+        IF key is found
+            PRINT "Key found"
+        ELSE
+            PRINT "Key not found"
+        END IF
+
+    ELSE IF choice = 3 THEN
+
+        READ key
+        SEARCH for key
+
+        IF key is found
+            MARK its position as DELETED
+            PRINT "Key deleted"
+        ELSE
+            PRINT "Key not found"
+        END IF
+
+    ELSE IF choice = 4 THEN
+
+        DISPLAY all occupied hash table entries
+
+    END IF
+
+UNTIL choice = 0
+
+STOP
