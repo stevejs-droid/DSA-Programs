@@ -1,0 +1,39 @@
+ALGORITHM MERGE(A, low, mid, high)
+
+CREATE temporary arrays
+
+SET i = low
+SET j = mid + 1
+SET k = low
+
+WHILE i <= mid AND j <= high
+
+    IF A[i] <= A[j] THEN
+        TEMP[k] = A[i]
+        INCREMENT i
+    ELSE
+        TEMP[k] = A[j]
+        INCREMENT j
+    END IF
+
+    INCREMENT k
+
+END WHILE
+
+WHILE i <= mid
+    TEMP[k] = A[i]
+    INCREMENT i
+    INCREMENT k
+END WHILE
+
+WHILE j <= high
+    TEMP[k] = A[j]
+    INCREMENT j
+    INCREMENT k
+END WHILE
+
+FOR i = low TO high
+    A[i] = TEMP[i]
+END FOR
+
+STOP
