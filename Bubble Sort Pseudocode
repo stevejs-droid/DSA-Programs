@@ -1,0 +1,31 @@
+START
+
+READ n
+DECLARE array A[n]
+
+FOR i = 0 TO n-1
+    READ A[i]
+END FOR
+
+FOR i = 0 TO n-2
+    SET swapped = false
+
+    FOR j = 0 TO n-i-2
+        IF A[j] > A[j+1] THEN
+            SWAP A[j] AND A[j+1]
+            SET swapped = true
+        END IF
+    END FOR
+
+    IF swapped = false THEN
+        BREAK
+    END IF
+END FOR
+
+PRINT "Sorted array"
+
+FOR i = 0 TO n-1
+    PRINT A[i]
+END FOR
+
+STOP
