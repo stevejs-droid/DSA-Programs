@@ -47,7 +47,7 @@ The repository is intended for learning, practicing, and understanding how commo
 
 ## 📁 Repository Structure
 
-```text
+text
 DSA-Programs/
 │
 ├── BFS.c
@@ -69,7 +69,7 @@ DSA-Programs/
 ├── KTU/
 │
 └── Pseudocode and Algorithm Files
-```
+
 
 *The structure above reflects the main files and folders; filenames may change as the repository is organised.*
 
@@ -89,35 +89,33 @@ DSA-Programs/
 
 1. Clone the repository:
 
-```bash
+bash
 git clone https://github.com/stevejs-droid/DSA-Programs.git
-```
+
 
 2. Navigate to the repository:
 
-```bash
+bash
 cd DSA-Programs
-```
+
 
 3. Compile a C program:
 
-```bash
+bash
 gcc BFS.c -o BFS
-```
 
 4. Run the program:
 
 **Windows:**
-```bash
+bash
 .\BFS
-```
+
 
 **Linux / macOS:**
-```bash
+bash
 ./BFS
-```
 
-Replace `BFS.c` with the filename of the program you want to execute.
+Replace BFS.c with the filename of the program you want to execute.
 
 ---
 
@@ -132,3 +130,26 @@ Replace `BFS.c` with the filename of the program you want to execute.
 ---
 
 ## 🛠️ Technologies
+🛠️ Technologies Used
+
+Programming Language: C
+
+Compiler: GCC
+
+Version Control: Git and GitHub
+
+📖 Purpose
+
+This repository serves as a practical collection of my learning and implementation of Data Structures and Algorithms using C.
+
+It will be updated with improvements, additional programs, and documentation as I continue learning.
+
+👨‍💻 Author
+
+Steve J. Stephen
+
+GitHub: @stevejs-droid
+
+⭐ If you find this repository useful, feel free to explore the programs and use them for learning and practice.
+
+Happy Coding!
