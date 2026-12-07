@@ -47,7 +47,6 @@ The repository is intended for learning, practicing, and understanding how commo
 
 ## 📁 Repository Structure
 
-text
 DSA-Programs/
 │
 ├── BFS.c
@@ -69,8 +68,6 @@ DSA-Programs/
 ├── KTU/
 │
 └── Pseudocode and Algorithm Files
-
-
 *The structure above reflects the main files and folders; filenames may change as the repository is organised.*
 
 ---
