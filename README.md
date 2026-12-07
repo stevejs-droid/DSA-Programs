@@ -46,6 +46,7 @@ The repository is intended for learning, practicing, and understanding how commo
 ---
 
 ## 📁 Repository Structure
+
 ```text
 DSA-Programs/
 │
@@ -71,6 +72,7 @@ DSA-Programs/
 ```
 
 *The structure above reflects the main files and folders; filenames may change as the repository is organised.*
+
 ---
 
 ## ⚙️ Requirements
@@ -127,29 +129,33 @@ Replace `BFS.c` with the filename of the program you want to execute.
 - Understand algorithm steps through pseudocode.
 - Practice programming and debugging.
 - Analyse time and space complexity.
+
 ---
 
-## 🛠️ Technologies
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-Programming Language: C
+- **Programming Language:** C
+- **Compiler:** GCC
+- **Version Control:** Git and GitHub
 
-Compiler: GCC
+---
 
-Version Control: Git and GitHub
-
-📖 Purpose
+## 📖 Purpose
 
 This repository serves as a practical collection of my learning and implementation of Data Structures and Algorithms using C.
 
 It will be updated with improvements, additional programs, and documentation as I continue learning.
 
-👨‍💻 Author
+---
 
-Steve J. Stephen
+## 👨‍💻 Author
 
-GitHub: @stevejs-droid
+**Steve J. Stephen**
+
+GitHub: [@stevejs-droid](https://github.com/stevejs-droid)
+
+---
 
 ⭐ If you find this repository useful, feel free to explore the programs and use them for learning and practice.
 
-Happy Coding!
+**Happy Coding!**
