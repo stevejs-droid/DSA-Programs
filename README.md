@@ -87,33 +87,35 @@ DSA-Programs/
 
 1. Clone the repository:
 
-bash
+```bash
 git clone https://github.com/stevejs-droid/DSA-Programs.git
-
+```
 
 2. Navigate to the repository:
 
-bash
+```bash
 cd DSA-Programs
-
+```
 
 3. Compile a C program:
 
-bash
+```bash
 gcc BFS.c -o BFS
+```
 
 4. Run the program:
 
 **Windows:**
-bash
+```bash
 .\BFS
-
+```
 
 **Linux / macOS:**
-bash
+```bash
 ./BFS
+```
 
-Replace BFS.c with the filename of the program you want to execute.
+Replace `BFS.c` with the filename of the program you want to execute.
 
 ---
 
